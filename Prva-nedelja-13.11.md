@@ -18,7 +18,7 @@
 
 **Urađeno:** Obrađeni slučajevi upotrebe za HR sa pratećim dijagramom.
 
-**Planirano za naredni zadatak:** Opisivanje dodatnih slučajeva upotrebe, završavanje analize sistema.Dodavanje svih pratećih dijagrama.
+**Planirano za naredni zadatak:** Opisivanje dodatnih slučajeva upotrebe, završavanje analize sistema. Dodavanje svih pratećih dijagrama.
 
 ***
 
