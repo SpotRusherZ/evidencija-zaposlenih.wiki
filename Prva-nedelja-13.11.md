@@ -14,6 +14,14 @@
 
 ***
 
+### Jovan Rumenić, 1047/2023
+
+**Urađeno:** Obrađeni slučajevi upotrebe za HR sa pratećim dijagramom.
+
+**Planirano za naredni zadatak:** Opisivanje dodatnih slučajeva upotrebe, završavanje analize sistema.Dodavanje svih pratećih dijagrama.
+
+***
+
 ### Stevan Dragović, 1096/2023
 
 **Urađeno:** Za aktera zaposleni dodati slučajevi upotrebe: Unošenje radnih sati, Izmena tiketa.
