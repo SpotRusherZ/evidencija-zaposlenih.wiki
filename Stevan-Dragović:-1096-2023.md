@@ -1,2 +1,0 @@
-**Urađeno ove nedelje:** za aktera Zaposleni dodati slučajevi upotrebe: Unosenje radnih sati, Izmena tiketa.
-**Planirano za sledeću nedelju:** za aktera Zaposleni dodati preostale slučajeve upotrebe i proširiti sa još dijagrama.
