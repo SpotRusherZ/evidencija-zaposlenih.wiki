@@ -16,4 +16,6 @@
 
 **Urađeno:** Za aktera zaposleni dodati slučajevi upotrebe: Unošenje radnih sati, Izmena tiketa.
 
+***
+
 **Planirano za naredni zadatak:** Novi slučejevi upotrebe za aktera zaposleni i dodavanje ostalih dijagrama.
