@@ -12,10 +12,10 @@
 
 **Planirano za naredni zadatak:** Kompletiranje analize sistema, opisivanje novih slučajeva upotrebe
 
+***
+
 ### Stevan Dragović, 1096/2023
 
 **Urađeno:** Za aktera zaposleni dodati slučajevi upotrebe: Unošenje radnih sati, Izmena tiketa.
-
-***
 
 **Planirano za naredni zadatak:** Novi slučejevi upotrebe za aktera zaposleni i dodavanje ostalih dijagrama.
