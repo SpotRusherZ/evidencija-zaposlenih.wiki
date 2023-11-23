@@ -8,9 +8,9 @@
 
 ### Luka Kumburović, 1087/2023
 
-**Urađeno:** Opisani inicijalni slučajevi upotrebe za administratora sa pratećim dijagramima.
+**Urađeno:** Novi slucajevi upotrebe dodati za administratora. Dodat BPMN dijagram koji opisuje proces opremanja novog zaposlenog. Analiza sistema upotpunjena sa udruzenjima. Dodat slucaj upotrebe za udruzenja.
 
-**Planirano za naredni zadatak:** Kompletiranje analize sistema, opisivanje novih slučajeva upotrebe
+**Planirano za naredni zadatak:** Dizajn arhitekture sistema na visokom nivou.
 
 ***
 
