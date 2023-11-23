@@ -24,6 +24,6 @@
 
 ### Stevan Dragović, 1096/2023
 
-**Urađeno:** Za aktera zaposleni dodati slučajevi upotrebe: Unošenje radnih sati, Izmena tiketa.
+**Urađeno:** Za aktera zaposleni dodati slučajevi upotrebe: za aktera zaposleni "Prijavljivanje neradnih dana", a za udruzenje "Zahtev za osnivanje udruzenja". Dodati prateci dijagrami.
 
-**Planirano za naredni zadatak:** Novi slučejevi upotrebe za aktera zaposleni i dodavanje ostalih dijagrama.
+**Planirano za naredni zadatak:** Dizajn arhitekture sistema na visokom nivou.
