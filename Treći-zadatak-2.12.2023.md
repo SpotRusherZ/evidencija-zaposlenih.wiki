@@ -8,9 +8,9 @@
 
 ### Luka Kumburović, 1087/2023
 
-**Urađeno:** 
+**Urađeno:** Dodat ER dijagram za dizajn sastanaka u bazi podataka
 
-**Planirano za naredni zadatak:**
+**Planirano za naredni zadatak:** Zavrsavanje dizajna baze, arhitekture sistema
 
 ***
 
@@ -24,6 +24,6 @@
 
 ### Stevan Dragović, 1096/2023
 
-**Urađeno:** Dodajanje tabela vezanih za udruzenja u model baze podataka.
+**Urađeno:** Dodavanje tabela vezanih za udruzenja u model baze podataka.
 
 **Planirano za naredni zadatak:** Dizajn arhitekture sistema.
