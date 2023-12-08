@@ -16,9 +16,9 @@
 
 ### Jovan Rumenić, 1047/2023
 
-**Urađeno:** 
+**Urađeno:** Dodat je dijagram klasa za sistem.
 
-**Planirano za naredni zadatak:**
+**Planirano za naredni zadatak:** Rad na arhitekturi sistema i dodavanje dijagrama vezanih za arhitekturu.
 
 ***
 
