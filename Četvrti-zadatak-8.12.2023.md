@@ -1,0 +1,29 @@
+### Slobodan Jovanović, 1050/2023
+
+**Urađeno:**
+
+**Planirano za naredni zadatak:**
+
+***
+
+### Luka Kumburović, 1087/2023
+
+**Urađeno:** Dodat klasni dijagram za dizajn sastanaka i sala za arhitekturu sistema
+
+**Planirano za naredni zadatak:** Predlog sistema na visokom nivou, početak rada na grafičkom interfejsu
+
+***
+
+### Jovan Rumenić, 1047/2023
+
+**Urađeno:** 
+
+**Planirano za naredni zadatak:** 
+
+***
+
+### Stevan Dragović, 1096/2023
+
+**Urađeno:** 
+
+**Planirano za naredni zadatak:** 
