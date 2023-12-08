@@ -16,9 +16,9 @@
 
 ### Jovan Rumenić, 1047/2023
 
-**Urađeno:** Obrađeni slučajevi upotrebe za HR sa pratećim dijagramom.
+**Urađeno:**  Nacrtani su BPMN dijagrami za HR menadžera, opisan je slučaj upotrebe za udruženja, izvršene su promene i ispravke grešaka na slučajevima upotrebe kod HR-a.
 
-**Planirano za naredni zadatak:** Opisivanje dodatnih slučajeva upotrebe, završavanje analize sistema. Dodavanje svih pratećih dijagrama.
+**Planirano za naredni zadatak:** Priprema modela baze podataka, potencijalne dorade na do sad urađenom.
 
 ***
 
