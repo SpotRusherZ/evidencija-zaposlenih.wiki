@@ -24,6 +24,6 @@
 
 ### Stevan Dragović, 1096/2023
 
-**Urađeno:** Dodat klasni dijagram za udruzenja i predlog na najvisem nivou.
+**Urađeno:** Dodat klasni dijagram za udruzenja vezano za nivo arhitekture i predlog arhitekture na najvisem nivou.
 
-**Planirano za naredni zadatak:** Pocetak rada na graficko korisnickom interfejsu.
+**Planirano za naredni zadatak:** Pocetak rada na graficko korisnickom interfejsu, opis arhitekture na nizem nivou kao priprema za demo.
