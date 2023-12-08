@@ -24,6 +24,6 @@
 
 ### Stevan Dragović, 1096/2023
 
-**Urađeno:** 
+**Urađeno:** Dodat klasni dijagram za udruzenja i predlog na najvisem nivou.
 
-**Planirano za naredni zadatak:** 
+**Planirano za naredni zadatak:** Pocetak rada na graficko korisnickom interfejsu.
