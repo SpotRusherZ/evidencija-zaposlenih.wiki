@@ -1,8 +1,8 @@
 ### Slobodan Jovanović, 1050/2023
 
-**Urađeno:**
+**Urađeno:** Rad na ER modelu baze sistema
 
-**Planirano za naredni zadatak:**
+**Planirano za naredni zadatak:** Završavanje modela baze i rad na korisničkom interfejsu
 
 ***
 
