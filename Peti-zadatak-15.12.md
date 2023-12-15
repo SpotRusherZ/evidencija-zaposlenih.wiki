@@ -1,8 +1,8 @@
 ### Slobodan Jovanović, 1050/2023
 
-**Urađeno:**
+**Urađeno:** Završen je ER dijagram sistema i započet je rad na korisničkom interfejsu za vođu tima.
 
-**Planirano za naredni zadatak:**
+**Planirano za naredni zadatak:** Završavanje dela vezanog za korisnički interfejs i rad na demo-u.
 
 ***
 
