@@ -16,9 +16,9 @@
 
 ### Jovan Rumenić, 1047/2023
 
-**Urađeno:**
+**Urađeno:** Završen je ER dijagram i započet je rad na korisničkom interfejsu za HR menadžera.
 
-**Planirano za naredni zadatak:**
+**Planirano za naredni zadatak:** Završavanje dela vezanog za korisnički interfejs i rad na demo-u.
 
 ***
 
