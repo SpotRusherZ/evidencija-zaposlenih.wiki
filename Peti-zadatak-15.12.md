@@ -8,9 +8,9 @@
 
 ### Luka Kumburović, 1087/2023
 
-**Urađeno:** 
+**Urađeno:** Skice korisnickog interfejsa za administratora.
 
-**Planirano za naredni zadatak:**
+**Planirano za naredni zadatak:** Rad na demo-u, usavrsavanje dijagrama.
 
 ***
 
