@@ -16,9 +16,9 @@
 
 ### Jovan Rumenić, 1047/2023
 
-**Urađeno:** 
+**Urađeno:** Kreiranje ER dijagrama.
 
-**Planirano za naredni zadatak:** 
+**Planirano za naredni zadatak:** Završavanje  ER dijagrama i  početak rada na korisničkom interfejsu.
 
 ***
 
