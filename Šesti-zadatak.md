@@ -24,6 +24,6 @@
 
 ### Stevan Dragović, 1096/2023
 
-**Urađeno:** 
+**Urađeno: Refaktor slucajeva upotrebe za zaposlenog** 
 
 **Planirano za naredni zadatak:** 
