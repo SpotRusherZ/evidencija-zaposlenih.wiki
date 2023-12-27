@@ -1,8 +1,8 @@
 ### Slobodan Jovanović, 1050/2023
 
-**Urađeno:** 
+**Urađeno:** Završen je Demo i korisnički interfejs za vođu tima.
 
-**Planirano za naredni zadatak:** 
+**Planirano za naredni zadatak:** Sitne ispravke.
 
 ***
 
