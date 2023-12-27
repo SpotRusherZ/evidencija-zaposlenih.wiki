@@ -8,7 +8,7 @@
 
 ### Luka Kumburović, 1087/2023
 
-**Urađeno:**
+**Urađeno:** Spajanje udruzenja, refaktorisanje baze podataka, dodavanje materijala u glavni PDF
 
 **Planirano za naredni zadatak:** 
 
